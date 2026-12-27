@@ -1,0 +1,16 @@
+=== Независимая проверка (NumPy) ===
+OK  y in {0,1}           val=0.0000
+OK  x >= 0               val=0.0000
+OK  x <= cap*y           val=0.0000
+OK  balance_v1           val=0.0000
+OK  balance_v2           val=0.0000
+OK  balance_v3           val=0.0000
+OK  balance_v4           val=0.0000
+OK  balance_v5           val=0.0000
+OK  balance_v6           val=0.0000
+OK  balance_v7           val=0.0000
+OK  balance_v8           val=0.0000
+OK  flow_at_t=100.0      val=100.0000
+
+ALL PASS: True
+objective (recheck) = 4862.0000

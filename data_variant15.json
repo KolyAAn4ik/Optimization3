@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "variant": 15,
+    "seed": 10202,
+    "N": 2,
+    "Q": 2,
+    "Y": 26,
+    "n_nodes": 10,
+    "n_edges": 15,
+    "source": 0,
+    "sink": 9,
+    "demand": 100.0,
+    "units": {
+      "flow": "Мбит/с",
+      "capacity": "Мбит/с",
+      "fixed_cost": "у.е.",
+      "variable_cost": "у.е./Мбит/с"
+    }
+  },
+  "nodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "edges": [
+    {
+      "id": 0,
+      "u": 0,
+      "v": 1,
+      "fixed_cost": 735.0,
+      "variable_cost": 7.0,
+      "capacity": 81.0
+    },
+    {
+      "id": 1,
+      "u": 0,
+      "v": 2,
+      "fixed_cost": 226.0,
+      "variable_cost": 3.0,
+      "capacity": 110.0
+    },
+    {
+      "id": 2,
+      "u": 1,
+      "v": 2,
+      "fixed_cost": 464.0,
+      "variable_cost": 6.0,
+      "capacity": 147.0
+    },
+    {
+      "id": 3,
+      "u": 1,
+      "v": 5,
+      "fixed_cost": 274.0,
+      "variable_cost": 2.0,
+      "capacity": 115.0
+    },
+    {
+      "id": 4,
+      "u": 2,
+      "v": 3,
+      "fixed_cost": 471.0,
+      "variable_cost": 3.0,
+      "capacity": 73.0
+    },
+    {
+      "id": 5,
+      "u": 3,
+      "v": 4,
+      "fixed_cost": 675.0,
+      "variable_cost": 2.0,
+      "capacity": 118.0
+    },
+    {
+      "id": 6,
+      "u": 3,
+      "v": 6,
+      "fixed_cost": 794.0,
+      "variable_cost": 1.0,
+      "capacity": 91.0
+    },
+    {
+      "id": 7,
+      "u": 3,
+      "v": 7,
+      "fixed_cost": 338.0,
+      "variable_cost": 5.0,
+      "capacity": 77.0
+    },
+    {
+      "id": 8,
+      "u": 4,
+      "v": 5,
+      "fixed_cost": 296.0,
+      "variable_cost": 5.0,
+      "capacity": 144.0
+    },
+    {
+      "id": 9,
+      "u": 4,
+      "v": 6,
+      "fixed_cost": 283.0,
+      "variable_cost": 4.0,
+      "capacity": 132.0
+    },
+    {
+      "id": 10,
+      "u": 5,
+      "v": 6,
+      "fixed_cost": 374.0,
+      "variable_cost": 1.0,
+      "capacity": 126.0
+    },
+    {
+      "id": 11,
+      "u": 5,
+      "v": 9,
+      "fixed_cost": 359.0,
+      "variable_cost": 5.0,
+      "capacity": 69.0
+    },
+    {
+      "id": 12,
+      "u": 6,
+      "v": 7,
+      "fixed_cost": 214.0,
+      "variable_cost": 3.0,
+      "capacity": 89.0
+    },
+    {
+      "id": 13,
+      "u": 7,
+      "v": 8,
+      "fixed_cost": 212.0,
+      "variable_cost": 7.0,
+      "capacity": 76.0
+    },
+    {
+      "id": 14,
+      "u": 8,
+      "v": 9,
+      "fixed_cost": 568.0,
+      "variable_cost": 5.0,
+      "capacity": 134.0
+    }
+  ]
+}

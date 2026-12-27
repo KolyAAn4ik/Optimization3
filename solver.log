@@ -1,0 +1,4 @@
+Status: 0 (Optimization terminated successfully. (HiGHS Status 7: Optimal))
+Objective: 4862.00
+y_e: [1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1]
+x_e: [69.0, 31.0, 0.0, 69.0, 31.0, 0.0, 0.0, 31.0, 0.0, 0.0, 0.0, 69.0, 0.0, 31.0, 31.0]
